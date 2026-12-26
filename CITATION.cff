@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you cite this preprint, please use the metadata below."
+title: "Polyakov's (1975) Mass-Gap Law Holds for Every Charge in 2D O(N) Models with N ≥ 4"
+type: article
+authors:
+  - family-names: "Goel"
+    given-names: "Dave"
+    orcid: "https://orcid.org/0009-0008-7568-1943"
+version: "v1"
+date-released: 2026-12-26
+doi: "10.5281/zenodo.25648944"
+repository-code: "https://github.com/david44hello/paper_polyakov_mass_gap_2d_on_models"
